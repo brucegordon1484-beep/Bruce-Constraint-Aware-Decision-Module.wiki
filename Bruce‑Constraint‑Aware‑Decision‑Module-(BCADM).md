@@ -1,5 +1,3 @@
-Welcome to the Bruce-Constraint-Aware-Decision-Module wiki!
-
 Bruce‑Constraint‑Aware‑Decision‑Module (BCADM)
 Updated Architecture — Post‑Patch Revision
 Overview
@@ -14,21 +12,19 @@ ActionSelector — simulates each action under constraints and selects the optim
 This update replaces the older retry‑loop behavior and stabilizes BCADM’s decision cycle.
 
 Core Principles
-BCADM operates on five foundational ideas:
-
-Constraint Awareness  
+Constraint Awareness
 Every action is evaluated against environmental boundaries before execution.
 
-Action Simulation  
+Action Simulation
 BCADM simulates each candidate action to predict its resulting state.
 
-Scoring & Selection  
+Scoring & Selection
 Actions are scored based on structural desirability (e.g., proximity to safe zones).
 
-Action Contracts  
+Action Contracts
 BCADM logs the difference between requested and achieved movement, including boundary interventions.
 
-Structural Pattern Accumulation  
+Structural Pattern Accumulation
 Each step contributes to a world‑model history used for pattern analysis.
 
 Updated Architecture (Patch Version)
@@ -98,6 +94,54 @@ structural questions
 chosen action
 
 action contract
+
+score
+
+This produces a complete structural trajectory and demonstrates BCADM’s stability under repeated constraint‑aware decisions.
+
+What the Patch Fixes
+The patch resolves:
+
+excessive looping
+
+unstable constraint resolution
+
+inconsistent scoring
+
+non‑deterministic action selection
+
+missing action‑contract structure
+
+The updated BCADM is now:
+
+stable
+
+predictable
+
+interpretable
+
+structurally consistent
+
+research‑grade
+
+Licensing Notice
+BCADM is dual‑licensed.
+
+Non‑commercial use is free under the open license.
+
+Any commercial use requires notification, negotiation, and explicit permission from the author.
+
+Commercial users must involve the author in all financial decisions related to BCADM, including:
+
+paid integrations
+
+enterprise deployments
+
+robotics applications
+
+game‑engine commercial use
+
+derivative commercial products
 
 score
 
